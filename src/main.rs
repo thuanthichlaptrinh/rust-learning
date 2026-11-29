@@ -1,3 +1,4 @@
 fn main() {
-    println!("Hello, world!");
+    let variable: String = "hello".to_owned();
+    print!("{}", variable);
 }
