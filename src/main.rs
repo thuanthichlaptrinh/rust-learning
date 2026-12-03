@@ -1,4 +1,4 @@
 fn main() {
-    let variable: String = "hello".to_owned();
-    print!("{}", variable);
+    let number = [100, 200, 300];
+    println!("{}", number[1]);
 }
